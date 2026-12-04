@@ -2,7 +2,6 @@ const EventEmitter = require("events");
 
 const appEvents = new EventEmitter();
 
-// User registration event
 appEvents.on("user:registered", (user) => {
 
     console.log(
@@ -12,7 +11,6 @@ appEvents.on("user:registered", (user) => {
 
 });
 
-// Chat message event
 appEvents.on("chat:message", (data) => {
 
     console.log(
