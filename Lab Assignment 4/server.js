@@ -146,16 +146,13 @@ io.on("connection", (socket) => {
 
         };
 
-        // EventEmitter
         appEvents.emit("chat:message", chatData);
 
-        // Broadcast message
         io.to(room).emit("newMessage", chatData);
 
     });
 
 
-    // DISCONNECT
     socket.on("disconnect", () => {
 
         console.log(
@@ -168,7 +165,6 @@ io.on("connection", (socket) => {
 });
 
 
-// START SERVER
 const PORT = process.env.PORT || 3000;
 
 async function startServer() {
