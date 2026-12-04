@@ -107,7 +107,6 @@ router.put("/:id", async (req, res) => {
 });
 
 
-// DELETE NOTE
 router.delete("/:id", async (req, res) => {
 
     if (!ObjectId.isValid(req.params.id)) {
