@@ -31,7 +31,6 @@ const io = new Server(server, {
 app.use(express.json());
 
 
-// HOME ROUTE
 app.get("/", (req, res) => {
 
     res.json({
@@ -41,7 +40,6 @@ app.get("/", (req, res) => {
 });
 
 
-// AUTH ROUTES
 app.use("/api/auth", authRoutes);
 
 
