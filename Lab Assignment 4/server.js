@@ -120,7 +120,6 @@ io.on("connection", (socket) => {
     });
 
 
-    // SEND MESSAGE
     socket.on("chatMessage", (data) => {
 
         if (
