@@ -43,11 +43,9 @@ app.get("/", (req, res) => {
 app.use("/api/auth", authRoutes);
 
 
-// NOTES ROUTES
 app.use("/api/notes", noteRoutes);
 
 
-// PROTECTED PROFILE ROUTE
 app.get("/api/profile", authenticateToken, (req, res) => {
 
     res.json({
@@ -58,7 +56,6 @@ app.get("/api/profile", authenticateToken, (req, res) => {
 });
 
 
-// ADMIN ROUTE
 app.get(
     "/api/admin",
     authenticateToken,
