@@ -31,7 +31,6 @@ function authenticateToken(req, res, next) {
 }
 
 
-// Role Based Access Control
 function allowRoles(...roles) {
 
     return (req, res, next) => {

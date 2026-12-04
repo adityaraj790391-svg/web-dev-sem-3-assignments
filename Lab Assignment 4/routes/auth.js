@@ -8,7 +8,6 @@ const appEvents = require("../utils/events");
 const router = express.Router();
 
 
-// SIGNUP
 router.post("/signup", async (req, res) => {
 
     try {
@@ -41,7 +40,6 @@ router.post("/signup", async (req, res) => {
             });
         }
 
-        // Hash password
         const hashedPassword = await bcrypt.hash(password, 10);
 
         const user = {
