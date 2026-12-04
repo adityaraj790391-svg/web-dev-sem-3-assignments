@@ -52,7 +52,7 @@ router.post("/signup", async (req, res) => {
 
         const result = await users.insertOne(user);
 
-        // Generate registration event
+
         appEvents.emit("user:registered", {
             username: user.username,
             email: user.email
