@@ -70,7 +70,6 @@ app.get(
 );
 
 
-// SOCKET.IO AUTHENTICATION
 io.use((socket, next) => {
 
     const token = socket.handshake.auth.token;
@@ -97,7 +96,6 @@ io.use((socket, next) => {
 });
 
 
-// REAL-TIME CHAT
 io.on("connection", (socket) => {
 
     console.log(
@@ -106,7 +104,6 @@ io.on("connection", (socket) => {
     );
 
 
-    // JOIN ROOM
     socket.on("joinRoom", (roomName) => {
 
         const room = String(roomName || "general")
