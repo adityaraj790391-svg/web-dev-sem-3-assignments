@@ -59,7 +59,6 @@ router.get("/", async (req, res) => {
 });
 
 
-// UPDATE NOTE
 router.put("/:id", async (req, res) => {
 
     if (!ObjectId.isValid(req.params.id)) {
