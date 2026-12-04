@@ -1,0 +1,57 @@
+
+[
+  {
+    "name": "MacBook Air M4",
+    "sku": "LAP-001",
+    "category": "Electronics",
+    "price": 99900,
+    "quantity": 10,
+    "reorderLevel": 3,
+    "supplier": "Apple"
+  },
+  {
+    "name": "Wireless Mouse",
+    "sku": "ACC-002",
+    "category": "Accessories",
+    "price": 799,
+    "quantity": 25,
+    "reorderLevel": 5,
+    "supplier": "Logitech"
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "sku": "ACC-003",
+    "category": "Accessories",
+    "price": 2499,
+    "quantity": 4,
+    "reorderLevel": 5,
+    "supplier": "Redragon"
+  },
+  {
+    "name": "USB-C Hub",
+    "sku": "ACC-004",
+    "category": "Accessories",
+    "price": 1499,
+    "quantity": 15,
+    "reorderLevel": 4,
+    "supplier": "Anker"
+  },
+  {
+    "name": "Samsung Monitor",
+    "sku": "MON-005",
+    "category": "Electronics",
+    "price": 14999,
+    "quantity": 8,
+    "reorderLevel": 3,
+    "supplier": "Samsung"
+  },
+  {
+    "name": "USB Flash Drive 64GB",
+    "sku": "STO-006",
+    "category": "Storage",
+    "price": 599,
+    "quantity": 40,
+    "reorderLevel": 10,
+    "supplier": "SanDisk"
+  }
+]
