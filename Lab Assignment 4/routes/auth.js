@@ -78,7 +78,6 @@ router.post("/signup", async (req, res) => {
 });
 
 
-// LOGIN
 router.post("/login", async (req, res) => {
 
     try {
@@ -105,7 +104,6 @@ router.post("/login", async (req, res) => {
 
         }
 
-        // Generate JWT token
         const token = jwt.sign(
             {
                 userId: user._id.toString(),
