@@ -9,11 +9,9 @@ const {
 
 const router = express.Router();
 
-// Protect all notes routes
 router.use(authenticateToken);
 
 
-// CREATE NOTE
 router.post("/", async (req, res) => {
 
     const { title, content } = req.body;
