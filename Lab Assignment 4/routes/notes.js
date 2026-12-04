@@ -42,7 +42,6 @@ router.post("/", async (req, res) => {
 });
 
 
-// READ NOTES
 router.get("/", async (req, res) => {
 
     const notes = await getDB()
